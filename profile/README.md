@@ -12,7 +12,7 @@
 
 </div>
 
-Mistgate is an open-source panel for people who run a VPN for others: family, friends, a community or a small team. It runs Hysteria2, VLESS and AmneziaWG. You add a server from the browser with its IP and the panel's SSH key or the root password, and each person gets one link. The panel checks every server the way an app does and tells you in Telegram when one breaks. It is two static Go binaries with SQLite and systemd, no Docker, under the AGPL-3.0.
+Mistgate is an open-source panel for people who run a VPN for others: family, friends, a community or a small team. It runs Hysteria2, VLESS and AmneziaWG; several protocols can share one TCP 443 on a server. You add a server from the browser with its IP and the panel's SSH key or the root password, and each person gets one link. The panel checks every server the way an app does and tells you in Telegram when one breaks. To a stranger each server shows an ordinary small site that the panel builds from a template: ten kinds, seventeen countries, different every time. It is two static Go binaries with SQLite and systemd, no Docker, under the AGPL-3.0.
 
 <img alt="A Mistgate demo: a node is added over SSH from the browser, comes online with a profile and appears at once on a person's page" src="https://raw.githubusercontent.com/Mistgate/mistgate/main/docs/images/video/hero-en.webp" width="100%">
 
