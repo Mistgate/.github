@@ -12,13 +12,9 @@
 
 </div>
 
-Mistgate — открытая панель для тех, кто держит VPN для других людей: семьи, друзей, сообщества или небольшой команды. Она работает с Hysteria2, VLESS и AmneziaWG. Сервер добавляется из браузера по IP и паролю root, у каждого человека одна ссылка. Панель проверяет каждый сервер так же, как это делает приложение, и пишет в Telegram, если какой-то из них сломался. Это два статических бинарника на Go, SQLite и systemd, без Docker, лицензия AGPL-3.0.
+Mistgate — открытая панель для тех, кто держит VPN для других людей: семьи, друзей, сообщества или небольшой команды. Она работает с Hysteria2, VLESS и AmneziaWG. Сервер добавляется из браузера по IP с SSH-ключом панели или паролем root, у каждого человека одна ссылка. Панель проверяет каждый сервер так же, как это делает приложение, и пишет в Telegram, если какой-то из них сломался. Это два статических бинарника на Go, SQLite и systemd, без Docker, лицензия AGPL-3.0.
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Mistgate/mistgate/main/docs/images/readme/overview-dark-ru.webp">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Mistgate/mistgate/main/docs/images/readme/overview-light-ru.webp">
-  <img alt="Админка Mistgate: шесть нод с их состоянием и скоростью, одна открытая проблема, последние события" src="https://raw.githubusercontent.com/Mistgate/mistgate/main/docs/images/readme/overview-dark-ru.webp" width="100%">
-</picture>
+<img alt="Демо Mistgate: нода добавляется по SSH из браузера, выходит на связь с профилем и сразу появляется на странице человека" src="https://raw.githubusercontent.com/Mistgate/mistgate/main/docs/images/video/hero-ru.webp" width="100%">
 
 ### Панель
 
