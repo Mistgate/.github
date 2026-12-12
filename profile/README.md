@@ -10,6 +10,8 @@
 
 <p><b>English</b> · <a href="https://github.com/Mistgate/.github/blob/main/profile/README.ru.md">Русский</a></p>
 
+<p><a href="https://x.com/mistgateapp"><img alt="Follow @mistgateapp on X" src="https://img.shields.io/badge/X-%40mistgateapp-000000?logo=x&logoColor=white"></a></p>
+
 </div>
 
 Mistgate is an open-source panel for people who run a VPN for others: family, friends, a community or a small team. It runs Hysteria2, VLESS and AmneziaWG; several protocols can share one TCP 443 on a server. You add a server from the browser with its IP and the panel's SSH key or the root password, and each person gets one link. The panel checks every server the way an app does and tells you in Telegram when one breaks. To a stranger each server shows an ordinary small site that the panel builds from a template: ten kinds, seventeen countries, different every time. It is two static Go binaries with SQLite and systemd, no Docker, under the AGPL-3.0.
@@ -20,6 +22,7 @@ Mistgate is an open-source panel for people who run a VPN for others: family, fr
 
 - **Code:** [Mistgate/mistgate](https://github.com/Mistgate/mistgate)
 - **Documentation:** [mistgate.app](https://mistgate.app/)
+- **News:** [@mistgateapp on X](https://x.com/mistgateapp)
 - **Releases:** [signed Linux binaries for amd64 and arm64](https://github.com/Mistgate/mistgate/releases/latest)
 - **Compared with** 3x-ui, Remnawave, Hiddify, PasarGuard and s-ui: [the table and its sources](https://github.com/Mistgate/mistgate/blob/main/docs/en/reference/comparison.md)
 
